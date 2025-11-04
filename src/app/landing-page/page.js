@@ -1,20 +1,27 @@
 import Script from "next/script";
 import SetupPage from "./SetupPage";
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import TrustStrip from "@/components/TrustStrip";
+import FeatureGrid from "@/components/FeatureGrid";
+import HowItWorks from "@/components/HowItWorks";
+import Testimonial from "@/components/Testimonial";
+import Pricing from "@/components/Pricing";
+import Footer from "@/components/Footer";
 
-export const metadata = {
-  title: "HP - Professional Printer Download Driver & Setup Solutions",
-  description:
-    "Expert printer services including installation, troubleshooting, maintenance, and 24/7 technical assistance for all printer brands.",
-  icons: {
-    icon: "/hplogo.png",
-  },
-};
+// export const metadata = {
+//   title: "HP - Professional Printer Download Driver & Setup Solutions",
+//   description:
+//     "Expert printer services including installation, troubleshooting, maintenance, and 24/7 technical assistance for all printer brands.",
+//   icons: {
+//     icon: "/hplogo.png",
+//   },
+// };
 
 export default function Page() {
   return (
     <>
-      {/* ✅ Load Tawk.to script properly */}
-      <Script
+      {/* <Script
         id="tawk-to"
         strategy="afterInteractive"
         dangerouslySetInnerHTML={{
@@ -32,7 +39,16 @@ export default function Page() {
         }}
       />
 
-      <SetupPage />
+      <SetupPage /> */}
+
+      <Header/>
+    <Hero/>
+    <TrustStrip/>
+    <FeatureGrid/>
+    <HowItWorks/>
+    <Testimonial/>
+    <Pricing/>
+    <Footer/>
     </>
   );
 }
